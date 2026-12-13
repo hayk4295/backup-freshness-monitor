@@ -1,0 +1,5 @@
+{
+  "backups": [
+    {"name": "demo-backup", "path": "example-backup.txt", "max_age_hours": 24}
+  ]
+}
